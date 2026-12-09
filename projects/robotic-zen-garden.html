@@ -1,29 +1,230 @@
+
 <!doctype html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Robotic Zen Garden — engineering project by Jack Peters">
   <title>Robotic Zen Garden | Jack Peters</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
+
 <body>
-<header><div class="wrap nav"><a class="brand" href="../index.html#home">Jack<span> Peters.</span></a><nav class="navlinks" aria-label="Main navigation"><a href="../index.html#projects">Projects</a><a href="../index.html#experience">Experience</a><a href="../index.html#about">About</a><a href="../index.html#contact">Contact</a></nav></div></header>
-<main><div class="wrap">
-  <div class="page-hero">
-    <a class="back" href="../index.html#projects">← Back to projects</a>
-    <div class="eyebrow" style="margin-top:30px">Robotics · Electromechanical Design</div>
-    <h1>Robotic Zen Garden</h1>
-    <p class="page-summary">An interactive sand display combining mechanical design, inverse kinematics, embedded systems, and environmental sensing.</p>
-    <div class="meta"><span class="tag">Onshape</span><span class="tag">ESP32</span><span class="tag">Inverse Kinematics</span></div>
-  </div>
-  <div class="media-placeholder" style="min-height:350px;margin-bottom:26px"><strong>Project photo coming soon</strong></div>
-  <div class="detail-grid"><div>
-    <div class="content-block"><h2>Project overview</h2><p>The Robotic Zen Garden is designed to draw patterns in sand using a custom belt-driven, two-link robotic arm powered by two NEMA 17 stepper motors and controlled by an ESP32.</p></div>
-    <div class="content-block"><h2>Design &amp; development</h2><ul class="detail-list"><li>Custom mechanical design with belt-driven joints.</li><li>Inverse kinematics to convert drawing trajectories into joint movements.</li><li>Web interface for user interaction.</li><li>Digital microphone and dynamic LED lighting designed to respond to ambient sound.</li></ul></div>
-    <div class="content-block"><h2>Photo gallery</h2><div class="gallery"><div class="media-placeholder">CAD model coming soon</div><div class="media-placeholder">Prototype photo coming soon</div></div></div>
-  </div><aside><div class="content-block"><h2>Project details</h2><p><strong>Course</strong><br>ME416 — Introduction to Robotics</p><p><strong>Tools &amp; skills</strong></p><div class="tags"><span class="tag">Onshape</span><span class="tag">C++</span><span class="tag">ESP32</span><span class="tag">Stepper Motors</span></div></div><div class="content-block"><h2>More projects</h2><p><a class="textlink" href="../index.html#projects">Browse all projects →</a></p></div></aside></div>
-</div></main>
-<footer style="margin-top:65px"><div class="wrap">© <span id="year">2026</span> Jack Peters · Built with GitHub Pages</div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
-<script src="../lightbox.js" defer></script>
-</body></html>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="../index.html#home">
+        Jack<span> Peters.</span>
+      </a>
+
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="../index.html#projects">Projects</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+
+      <!-- PROJECT HEADER -->
+      <div class="page-hero">
+        <a class="back" href="../index.html#projects">
+          ← Back to projects
+        </a>
+
+        <div class="eyebrow" style="margin-top:30px">
+          Robotics · Electromechanical Design
+        </div>
+
+        <h1>Robotic Zen Garden</h1>
+
+        <p class="page-summary">
+          Designed an interactive sand drawing system with
+          a custom belt-driven, two-link robotic arm, ESP32
+          motion control, inverse kinematics, and ambient
+          sound-responsive drawing speed and LED lighting.
+        </p>
+
+        <div class="meta">
+          <span class="tag">Onshape</span>
+          <span class="tag">ESP32</span>
+          <span class="tag">Inverse Kinematics</span>
+          <span class="tag">Mechanical Design</span>
+        </div>
+      </div>
+
+      <!-- PROJECT COVER PHOTO -->
+      <div
+        class="media-placeholder"
+        style="min-height:350px;margin-bottom:26px"
+      >
+        <div>
+          <strong>Project cover photo</strong>
+          <small>Robotic Zen Garden CAD model or physical assembly.</small>
+        </div>
+      </div>
+
+      <!-- PROJECT CONTENT -->
+      <div class="detail-grid">
+
+        <div>
+
+          <!-- PROJECT OVERVIEW -->
+          <div class="content-block">
+            <h2>Project overview</h2>
+
+            <p>
+              The goal was to combine mechanical design,
+              inverse kinematics, embedded control, and
+              environmental sensing into an interactive
+              robotic sand display.
+            </p>
+          </div>
+
+          <!-- DESIGN & DEVELOPMENT -->
+          <div class="content-block">
+            <h2>Design &amp; development</h2>
+
+            <p>Highlights of the design and build process:</p>
+
+            <ul class="detail-list">
+
+              <li>
+                Designed a custom belt-driven, two-link
+                robotic arm using Onshape and two NEMA 17
+                stepper motors.
+              </li>
+
+              <li>
+                Applied inverse kinematics and ESP32-based
+                motion control to generate drawing patterns
+                in the sand.
+              </li>
+
+              <li>
+                Developed a web-based interface for user
+                interaction and pattern selection.
+              </li>
+
+              <li>
+                Incorporated a digital microphone to adjust
+                drawing speed and LED colors in response
+                to ambient sound levels.
+              </li>
+
+            </ul>
+          </div>
+
+          <!-- PHOTO GALLERY -->
+          <div class="content-block">
+            <h2>Photo gallery</h2>
+
+            <div class="gallery">
+
+              <!-- PHOTO 1: CAD MODEL -->
+              <div class="media-placeholder">
+                <div>
+                  <strong>CAD model</strong>
+                  <small>Robotic arm and mechanical assembly.</small>
+                </div>
+              </div>
+
+              <!-- PHOTO 2: PHYSICAL PROTOTYPE -->
+              <div class="media-placeholder">
+                <div>
+                  <strong>Physical prototype</strong>
+                  <small>Robotic Zen Garden assembly.</small>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <!-- VIDEO DEMONSTRATION -->
+          <div class="content-block">
+            <h2>Video demonstration</h2>
+
+            <div class="media-placeholder">
+              <div>
+                <strong>Video demonstration coming soon</strong>
+                <small>Robotic Zen Garden in operation.</small>
+              </div>
+            </div>
+          </div>
+
+          <!-- TESTING & RESULTS -->
+          <div class="content-block">
+            <h2>Testing &amp; results</h2>
+
+            <p>
+              Testing results and performance observations
+              will be added following system integration
+              and validation.
+            </p>
+          </div>
+
+        </div>
+
+        <!-- SIDEBAR -->
+        <aside>
+
+          <div class="content-block">
+            <h2>Project details</h2>
+
+            <p>
+              <strong>Category</strong><br>
+              Robotics · Electromechanical Design
+            </p>
+
+            <p><strong>Tools &amp; skills</strong></p>
+
+            <div class="tags">
+              <span class="tag">Onshape</span>
+              <span class="tag">ESP32</span>
+              <span class="tag">C++</span>
+              <span class="tag">Inverse Kinematics</span>
+              <span class="tag">Mechanical Design</span>
+              <span class="tag">Stepper Motors</span>
+              <span class="tag">Sensor Integration</span>
+            </div>
+          </div>
+
+          <div class="content-block">
+            <h2>More projects</h2>
+
+            <p>
+              <a class="textlink" href="../index.html#projects">
+                Browse all projects →
+              </a>
+            </p>
+          </div>
+
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer style="margin-top:65px">
+    <div class="wrap">
+      © <span id="year">2026</span>
+      Jack Peters · Built with GitHub Pages
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent =
+      new Date().getFullYear();
+  </script>
+
+  <!-- SHARED EXPANDABLE PHOTO VIEWER -->
+  <script src="../lightbox.js" defer></script>
+
+</body>
+</html>
