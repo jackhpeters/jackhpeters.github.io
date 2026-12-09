@@ -5,8 +5,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Wireless Robotic Arm — engineering project by Jack Peters">
-  <title>Wireless Robotic Arm | Jack Peters</title>
+  <meta name="description" content="Robotic Zen Garden — engineering project by Jack Peters">
+  <title>Robotic Zen Garden | Jack Peters</title>
   <link rel="stylesheet" href="../styles.css">
 </head>
 
@@ -38,37 +38,35 @@
         </a>
 
         <div class="eyebrow" style="margin-top:30px">
-          Robotics · Embedded Systems
+          Robotics · Electromechanical Design
         </div>
 
-        <h1>Wireless Robotic Arm</h1>
+        <h1>Robotic Zen Garden</h1>
 
         <p class="page-summary">
-          Built and programmed a 3-DOF robotic arm integrating
-          wireless MQTT control, AprilTag-based camera mapping,
-          and inverse kinematics for automated pick-and-place tasks.
+          Designed an interactive sand drawing system with
+          a custom belt-driven, two-link robotic arm, ESP32
+          motion control, inverse kinematics, and ambient
+          sound-responsive drawing speed and LED lighting.
         </p>
 
         <div class="meta">
-          <span class="tag">ESP32-S3</span>
-          <span class="tag">C++</span>
-          <span class="tag">Computer Vision</span>
+          <span class="tag">Onshape</span>
+          <span class="tag">ESP32</span>
           <span class="tag">Inverse Kinematics</span>
+          <span class="tag">Mechanical Design</span>
         </div>
       </div>
 
       <!-- PROJECT COVER PHOTO -->
-      <div style="margin-bottom:26px;">
-        <img
-          src="../images/SETUP_CAD.png"
-          alt="Robotic Arm CAD Setup"
-          style="
-            display:block;
-            width:100%;
-            height:auto;
-            border-radius:12px;
-          "
-        >
+      <div
+        class="media-placeholder"
+        style="min-height:350px;margin-bottom:26px"
+      >
+        <div>
+          <strong>Project cover photo</strong>
+          <small>Robotic Zen Garden CAD model or physical assembly.</small>
+        </div>
       </div>
 
       <!-- PROJECT CONTENT -->
@@ -81,9 +79,10 @@
             <h2>Project overview</h2>
 
             <p>
-              The goal was to combine mechanical motion,
-              embedded control, and camera-based localization
-              into a working pick-and-place system.
+              The goal was to combine mechanical design,
+              inverse kinematics, embedded control, and
+              environmental sensing into an interactive
+              robotic sand display.
             </p>
           </div>
 
@@ -94,20 +93,30 @@
             <p>Highlights of the design and build process:</p>
 
             <ul class="detail-list">
+
               <li>
-                Integrated ESP32-S3-based wireless control
-                using MQTT.
+                Designed a custom belt-driven, two-link
+                robotic arm using Onshape and two NEMA 17
+                stepper motors.
               </li>
 
               <li>
-                Applied camera mapping and AprilTag detection
-                to identify target positions.
+                Applied inverse kinematics and ESP32-based
+                motion control to generate drawing patterns
+                in the sand.
               </li>
 
               <li>
-                Used inverse kinematics to calculate robotic
-                arm positions for pick-and-place tasks.
+                Developed a web-based interface for user
+                interaction and pattern selection.
               </li>
+
+              <li>
+                Incorporated a digital microphone to adjust
+                drawing speed and LED colors in response
+                to ambient sound levels.
+              </li>
+
             </ul>
           </div>
 
@@ -117,76 +126,45 @@
 
             <div class="gallery">
 
-              <!-- PHOTO 1: ARM CAD -->
-              <img
-                src="../images/ARM_CAD.png"
-                alt="Wireless Robotic Arm CAD Assembly"
-                loading="lazy"
-                style="
-                  display:block;
-                  width:100%;
-                  height:auto;
-                  border-radius:12px;
-                "
-              >
+              <!-- PHOTO 1: CAD MODEL -->
+              <div class="media-placeholder">
+                <div>
+                  <strong>CAD model</strong>
+                  <small>Robotic arm and mechanical assembly.</small>
+                </div>
+              </div>
 
-              <!-- PHOTO 2: REAL-LIFE SETUP -->
-              <img
-                src="../images/SETUP_IRL.jpeg"
-                alt="Real-life robotic arm setup"
-                loading="lazy"
-                style="
-                  display:block;
-                  width:100%;
-                  height:auto;
-                  border-radius:12px;
-                "
-              >
+              <!-- PHOTO 2: PHYSICAL PROTOTYPE -->
+              <div class="media-placeholder">
+                <div>
+                  <strong>Physical prototype</strong>
+                  <small>Robotic Zen Garden assembly.</small>
+                </div>
+              </div>
 
             </div>
           </div>
 
-         
-<!-- VIDEO DEMONSTRATION -->
-<div class="content-block">
-  <h2>Video demonstration</h2>
+          <!-- VIDEO DEMONSTRATION -->
+          <div class="content-block">
+            <h2>Video demonstration</h2>
 
-  <div style="
-    position:relative;
-    width:100%;
-    aspect-ratio:16/9;
-    overflow:hidden;
-    border-radius:12px;
-    background:#000;
-  ">
-    <iframe
-      src="https://www.youtube.com/embed/C3UzBsjFbAo"
-      title="Wireless Robotic Arm Demonstration"
-      style="
-        position:absolute;
-        top:0;
-        left:0;
-        width:100%;
-        height:100%;
-        border:0;
-      "
-      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-      referrerpolicy="strict-origin-when-cross-origin"
-      allowfullscreen
-      loading="lazy"
-    ></iframe>
-  </div>
-</div>
-
+            <div class="media-placeholder">
+              <div>
+                <strong>Video demonstration coming soon</strong>
+                <small>Robotic Zen Garden in operation.</small>
+              </div>
+            </div>
+          </div>
 
           <!-- TESTING & RESULTS -->
           <div class="content-block">
             <h2>Testing &amp; results</h2>
 
             <p>
-              Add your actual measurements, testing observations,
-              outcomes, and lessons learned. This section is
-              intentionally left open rather than inventing results.
+              Testing results and performance observations
+              will be added following system integration
+              and validation.
             </p>
           </div>
 
@@ -200,16 +178,19 @@
 
             <p>
               <strong>Category</strong><br>
-              Robotics · Embedded Systems
+              Robotics · Electromechanical Design
             </p>
 
             <p><strong>Tools &amp; skills</strong></p>
 
             <div class="tags">
-              <span class="tag">ESP32-S3</span>
+              <span class="tag">Onshape</span>
+              <span class="tag">ESP32</span>
               <span class="tag">C++</span>
-              <span class="tag">Computer Vision</span>
               <span class="tag">Inverse Kinematics</span>
+              <span class="tag">Mechanical Design</span>
+              <span class="tag">Stepper Motors</span>
+              <span class="tag">Sensor Integration</span>
             </div>
           </div>
 
